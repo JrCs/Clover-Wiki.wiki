@@ -4,5 +4,4 @@
 
 [[Download Clover|https://sourceforge.net/projects/cloverefiboot/files/latest/download]]
 
-[[_TOC_]]
 
