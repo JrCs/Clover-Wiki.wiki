@@ -1,0 +1,1 @@
+#####Driver responsible to unlock VBIOS and make available "hidden" resolutions while UEFI booting. 

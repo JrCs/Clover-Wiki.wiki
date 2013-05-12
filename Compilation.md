@@ -10,7 +10,7 @@ Alright, to get started you're going to need a few things. So jump to which OS y
 
 If you're on OS X, you'll need to install Xcode, (GNU GCC toolset, git) and subversion. Subversion and git should be included in the Xcode command line tools, which are installed by default in versions previous to Xcode 4(?). Xcode 4 users will have to open Xcode preferences goto the Downloads section and install the tools.
 
-You can also use [[CloverGrower]] or [[CloverGrowerPro]] to automate the compilation process under OS X.
+You can also use [CloverGrower] or [CloverGrowerPro] to automate the compilation process under OS X.
 
 #####Linux
 

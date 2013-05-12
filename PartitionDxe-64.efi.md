@@ -1,0 +1,1 @@
+#####Driver responsible to produce logical BlockIO devices from a physical BlockIO device. The logical BlockIO devices are based on the format of the raw block devices media. Currently "El Torito CD-ROM", Legacy MBR, and GPT partition schemes are supported, needed by some BIOSes.

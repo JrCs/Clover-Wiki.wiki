@@ -1,0 +1,1 @@
+#####Driver responsible for Clover's */EFI/kexts/XXX* kext injection into kernelcache.
